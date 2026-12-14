@@ -66,39 +66,50 @@
 <p class="metadata"><strong>App</strong> Purrfect Pieces<br />
 <strong>Developer</strong> NebulaSoftStudio<br />
 <strong>Android package</strong> <code>com.NebulaSoftStudio.PurrfectPieces</code><br />
-<strong>Effective</strong> November 16, 2026</p>
-<p>This policy covers the public Android version of Purrfect Pieces distributed on Google Play and the website where this policy is published. You can play Purrfect Pieces offline, and your game progress and profile stay on your device.</p>
+<strong>Last updated</strong> December 14, 2026</p>
+<p>This policy covers the Android version of Purrfect Pieces distributed on Google Play and the website that hosts this policy. You can play puzzles offline. The game stores your save and profile on your device. When an internet connection is available, the app uses the online services described below.</p>
 <h2 id="information-stored-by-the-game">1. Information stored by the game</h2>
 <ul>
 <li><strong>Game state</strong> includes puzzle progress, completed paintings, unlocked cats, in-game coins, rewards and quest progress.</li>
-<li><strong>Preferences</strong> include settings you choose, such as sound and vibration.</li>
+<li><strong>Preferences</strong> include settings you choose, such as language, sound and vibration.</li>
 <li><strong>Player profile</strong> includes the display name, avatar and frame shown in the game. You can use a nickname for your display name.</li>
 </ul>
 <h2 id="how-the-game-uses-this-information">2. How the game uses this information</h2>
 <p>The game reads your save data to resume puzzles, show unlocked content, track rewards and remember your settings. It uses your profile choices to display your name, avatar and frame on your device.</p>
 <h2 id="accounts-advertising-and-online-features">3. Accounts, advertising and online features</h2>
-<p>You can play without creating a game account. Cloud backup, public leaderboards, ads, in-app purchases and gameplay analytics are disabled in this release. The game opens this policy in your browser when you select <strong>Privacy</strong> in its settings.</p>
+<p>You can play without providing an email address or setting a password. The Google Play release has cloud backup, in-game ads and in-app purchases disabled. Select <strong>Privacy</strong> in the game's settings to open this policy in your browser.</p>
+<p>When you open the online <strong>Ranks</strong> screen, Firebase Authentication can create an anonymous account with a unique user ID so the game can retrieve leaderboard entries and recognize your entry. When you choose to join the leaderboard, the game sends your display name, avatar and frame selections, and the number of paintings you have finished to Google Cloud Firestore. Other players can see those profile details, your score and your rank. If you have already joined, the game can update your existing entry when you reopen Ranks. Choose a nickname if you do not want your real name shown in Ranks.</p>
 <h2 id="third-party-services">4. Third-party services</h2>
 <ul>
+<li><strong>Google Analytics for Firebase</strong> receives app usage events, such as sessions, level starts and painting completions, to help us understand how people use the game. Analytics also processes an app-instance identifier, app and device information, and approximate region derived from network information. Depending on the device and Google Analytics settings, the SDK may also access device identifiers such as the Android advertising ID. <a href="https://support.google.com/analytics/answer/11593727">Google Analytics data collection</a></li>
+<li><strong>Firebase Crashlytics and Firebase Sessions</strong> collect crash reports, installation and session identifiers, app version, device model, Android version, and technical information such as memory and session timing. Google processes this information for crash reporting and stability metrics. We use the reports to diagnose crashes and other stability problems.</li>
+<li><strong>Firebase Remote Config and Firebase Installations</strong> use an installation identifier and technical information such as app and Android versions, language, country code and time zone to deliver game settings, including reward configuration. Google receives these details when the app requests settings from Firebase. <a href="https://firebase.google.com/docs/android/play-data-disclosure">Firebase data collection</a></li>
+<li><strong>Firebase Authentication and Cloud Firestore</strong> process the anonymous sign-in and leaderboard information described above. Firestore stores the leaderboard entry under the anonymous Firebase user ID.</li>
 <li><strong>Google Play</strong> handles installation and updates. Depending on your Android usage and diagnostics settings, Google may receive reports about crashes or freezes and make reports available to us through Play Console. We use those reports to investigate app stability. <a href="https://policies.google.com/privacy">Google Privacy Policy</a> · <a href="https://support.google.com/googleplay/android-developer/answer/9859174">Google Play crash reporting</a></li>
 <li><strong>GitHub Pages</strong> hosts this policy. GitHub records the IP address of visitors to GitHub Pages for security. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a></li>
 </ul>
 <h2 id="information-you-send-to-support">5. Information you send to support</h2>
 <p>If you contact us, we receive your contact address, your message and any attachments you choose to send. We use that information to respond, investigate the issue and follow up with you.</p>
 <h2 id="sharing-of-information">6. Sharing of information</h2>
-<p>Our email provider processes support correspondence to deliver and store messages. We may also disclose information from support correspondence if required by law.</p>
+<p>Google processes the analytics, diagnostic, configuration and leaderboard data needed to provide the services described above. Other players can view the leaderboard fields described in section 3. GitHub processes web requests to serve this policy, and our email provider processes support messages. We may disclose information from support correspondence when required by law.</p>
 <h2 id="retention-and-deletion">7. Retention and deletion</h2>
 <p>Your game save and profile remain on your device until you clear the app's storage or uninstall the game. To reset them, open Android <strong>Settings → Apps → Purrfect Pieces → Storage → Clear storage</strong>. This removes local progress and rewards for that installation.</p>
-<p>We keep support correspondence for the time needed to handle your request and meet applicable legal obligations. To ask about information you sent or request its deletion, use the contact instructions below.</p>
-<h2 id="security">8. Security</h2>
-<p>The game stores saves and preferences in its app-specific storage. Android manages access to that storage. This policy is served over HTTPS.</p>
+<p>Leaderboard data is stored on the server separately from your local save. Contact us to request removal of a leaderboard entry or deletion of its associated anonymous account. Include your in-game display name so we can start locating the entry. We may ask for additional information to verify that the entry is yours before acting on the request.</p>
+<p>Google documents a 90-day retention period for Crashlytics stack traces, extracted crash data and associated identifiers before deletion begins. Firebase retains the installation IDs used by Remote Config until deletion is requested through Firebase. The configured Google Analytics retention settings govern identifiable event data. <a href="https://firebase.google.com/support/privacy">Firebase retention practices</a> · <a href="https://support.google.com/analytics/answer/7667196">Google Analytics retention</a></p>
+<p>We retain support correspondence while handling your request and as needed for follow-up and applicable legal obligations. You can contact us to ask what information we hold about your request or to ask us to delete it.</p>
+<h2 id="secure-handling-of-personal-and-sensitive-data">8. Secure handling of personal and sensitive data</h2>
+<ul>
+<li><strong>On your device.</strong> The game keeps saves, preferences and the local profile in app-specific storage protected by Android's access controls. The game disables Android's standard app backup for this data.</li>
+<li><strong>In transit.</strong> Firebase services encrypt app communications in transit using HTTPS. This policy is also served over HTTPS.</li>
+<li><strong>On Google's servers.</strong> Firebase uses access controls to protect project data and encrypts Crashlytics reports and Firestore data at rest. Leaderboard writes use Firebase Authentication to identify the player. The leaderboard displays the fields described in section 3. <a href="https://firebase.google.com/support/privacy#security_information">Firebase security practices</a></li>
+<li><strong>Support correspondence.</strong> When you email us, send the information needed to investigate your request. Keep passwords, payment information and identity documents out of your message and any attachments.</li>
+</ul>
 <h2 id="childrens-privacy">9. Children's privacy</h2>
 <p>Creating a local profile does not require a real name or contact details. Parents and guardians can use the support contact below with any concerns about information a child has sent to us.</p>
 <h2 id="changes-to-this-policy">10. Changes to this policy</h2>
 <p>When the way Purrfect Pieces handles information changes, we will update this page and its effective date.</p>
 <h2 id="contact">11. Contact</h2>
 <p>Contact <strong>NebulaSoftStudio</strong> at <a href="mailto:minhpy30@gmail.com">minhpy30@gmail.com</a> for privacy questions, concerns or requests about information you have sent us.</p>
-
     </article>
   </main>
 </body>
